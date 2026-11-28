@@ -1,89 +1,135 @@
-<!-- ===================== BANNER ===================== -->
+<!-- ============================== BANNER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Paulo%20Ricardo&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web%20Full%20Stack%20%E2%80%A2%20Estudante%20de%20Computa%C3%A7%C3%A3o&descAlignY=58&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Paulo%20Ricardo&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descAlignY=56&descSize=20" alt="banner" />
 </p>
 
 <p align="center">
   <a href="https://github.com/pr223071">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=4FC3F7&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+mundo!+%F0%9F%91%8B;Desenvolvedor+Web+Full+Stack+%E2%98%95+%E2%9A%9B%EF%B8%8F;Java+no+back%2C+React+no+front;Node.js+%2B+MongoDB+%2B+PostgreSQL;Otimizando+de+O(n%C2%B2)+para+O(n+log+n)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=4FC3F7&center=true&vCenter=true&width=700&lines=%24+whoami;Paulo+Ricardo+%E2%80%94+dev+web+full+stack+%E2%98%95%E2%9A%9B%EF%B8%8F;Java+no+back-end.+React+no+front-end.;Node.js+%2B+PostgreSQL+%2B+MongoDB;Ordenando+o+ranking+com+Quick+Sort+%F0%9F%A6%96;Otimizando+de+O(n%C2%B2)+para+O(n+log+n)+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pr223071&label=visitas&color=2c5364&style=flat" alt="visitas" />
-  <img src="https://img.shields.io/badge/fase-4%C2%AA-4FC3F7?style=flat" alt="fase" />
-  <img src="https://img.shields.io/badge/disciplinas%20conclu%C3%ADdas-17-success?style=flat" alt="disciplinas" />
-  <img src="https://img.shields.io/badge/foco-aplica%C3%A7%C3%B5es%20web-blueviolet?style=flat" alt="foco" />
+  <img src="https://komarev.com/ghpvc/?username=pr223071&label=visitas%20no%20perfil&color=2c5364&style=for-the-badge" alt="visitas" />
+  <img src="https://img.shields.io/badge/fase-4%C2%AA-4FC3F7?style=for-the-badge" alt="fase" />
+  <img src="https://img.shields.io/badge/disciplinas%20conclu%C3%ADdas-17-2ea44f?style=for-the-badge" alt="disciplinas" />
 </p>
 
 ---
 
-## 🧑‍💻 Sobre mim
+## `$ cat sobre-mim.java`
 
 ```java
-public class Desenvolvedor {
+/**
+ * Estudante de Ciência da Computação que gosta de construir
+ * aplicações web de ponta a ponta: do banco de dados até a tela.
+ */
+public class PauloRicardo extends Desenvolvedor implements FullStack {
 
-    private final String nome    = "Paulo Ricardo";
-    private final String usuario = "pr223071";
-    private final String curso   = "Computação";
-    private final int    fase    = 4;
+    private final String github = "pr223071";
+    private final int    fase   = 4;
 
-    private final String[] backEnd  = { "Java", "Node.js" };
-    private final String[] frontEnd = { "JavaScript", "React" };
-    private final String[] bancos   = { "PostgreSQL", "MongoDB" };
-    private final String[] tambem   = { "C", "C++", "SQL" };
+    @Override
+    public Stack stack() {
+        return Stack.builder()
+                .backEnd ("Java", "Node.js")
+                .frontEnd("JavaScript", "React")
+                .bancos  ("PostgreSQL", "MongoDB", "MySQL")
+                .tambem  ("C", "C++")
+                .build();
+    }
 
-    private final String[] estudandoAgora = {
-        "Projeto e Otimização de Algoritmos",
-        "Desenvolvimento de Aplicações II",
-        "Gerenciamento de Dados II",
-        "Sistemas Operacionais",
-        "Resolução de Problemas Estruturados II",
-        "Cálculo Numérico"
-    };
-
-    public String paixao() {
-        return "Construir aplicações web do banco de dados até a tela.";
+    @Override
+    public String filosofia() {
+        return "Primeiro faz funcionar. Depois faz certo. Depois faz rápido.";
     }
 }
 ```
 
 ---
 
-## 🛠️ Stack
+## 🧰 Stack
 
-<h4 align="center">Back-end</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,express&perline=4" alt="back-end" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="170"><b>Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,nodejs,express" alt="back-end" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Front-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,react,html,css" alt="front-end" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Bancos de dados</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="bancos" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Também programo em</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp" alt="C e C++" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,figma" alt="ferramentas" /></td>
+  </tr>
+</table>
 
-<h4 align="center">Front-end</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,html,css&perline=4" alt="front-end" />
-</p>
+### 🏗️ Como eu construo uma aplicação
 
-<h4 align="center">Bancos de dados</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb&perline=2" alt="bancos de dados" />
-</p>
+```mermaid
+flowchart LR
+    U(["👤 Usuário"]) --> F["⚛️ React<br/>interface"]
+    F -- "requisições HTTP / JSON" --> B{"🔌 API REST"}
+    B --> N["🟩 Node.js + Express"]
+    B --> J["☕ Java + Spring"]
+    N --> M[("🍃 MongoDB")]
+    J --> P[("🐘 PostgreSQL")]
+```
 
-<h4 align="center">Também programo em</h4>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp&perline=2" alt="C e C++" />
-</p>
+---
 
-<h4 align="center">Ferramentas</h4>
+## 🏢 Projeto principal: Gestão de Espaços
+
+<table>
+  <tr>
+    <td>
+
+**Aplicação web para gestão de espaços**, desenvolvida na disciplina de **Desenvolvimento de Aplicações II**. É onde eu junto tudo o que venho aprendendo: interface, regras de negócio e dados.
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=flat" alt="em desenvolvimento" />
+<img src="https://img.shields.io/badge/projeto-acad%C3%AAmico-4FC3F7?style=flat" alt="acadêmico" />
+
+<a href="https://github.com/pr223071?tab=repositories&q=GestaoEspa"><img src="https://img.shields.io/badge/ver%20reposit%C3%B3rio-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="ver repositório" /></a>
+
+   </td>
+  </tr>
+</table>
+
+---
+
+## 🧩 Outros projetos e o que cada um me ensinou
+
+| | Projeto | O que é | Conceito aplicado |
+|:-:|---|---|---|
+| 🦖 | [**Jogo-dino-web**](https://github.com/pr223071/Jogo-dino-web) | Jogo web com ranking de jogadores | **Quick Sort** ordenando o ranking: algoritmo de verdade rodando num jogo |
+| 🏦 | [**sistema-bancario-java-poo**](https://github.com/pr223071/sistema-bancario-java-poo) | Sistema bancário com conta corrente e poupança | **POO e herança** em Java |
+| 🧮 | [**Calculadora-Java-com-Interface**](https://github.com/pr223071/Calculadora-Java-com-Interface) | Calculadora com interface gráfica | **Eventos e GUI** em Java |
+| 🛒 | [**mercado-preco-bom**](https://github.com/pr223071/mercado-preco-bom) | Site do mercado Preço Bom | **HTML e CSS**, layout de páginas |
+| 🍅 | [**catálogo-coopera-tomates**](https://github.com/pr223071?tab=repositories&q=coopera) | Catálogo de itens para os clientes escolherem | **Vitrine de produtos** na web |
+| 📸 | [**Site-Profissional-de-Fotografia**](https://github.com/pr223071/Site-Profissional-de-Fotografia) | Portfólio para fotógrafo | **Design de interação** aplicado |
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,linux&perline=6" alt="ferramentas" />
+  <a href="https://github.com/pr223071/Jogo-dino-web"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=Jogo-dino-web&theme=tokyonight&hide_border=true" alt="Jogo-dino-web" /></a>
+  <a href="https://github.com/pr223071/sistema-bancario-java-poo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=sistema-bancario-java-poo&theme=tokyonight&hide_border=true" alt="sistema-bancario-java-poo" /></a>
 </p>
 
 ---
 
-## 🗺️ Minha trilha na graduação
+## 🎓 Minha trilha na Ciência da Computação
 
 ```mermaid
 timeline
-    title Jornada acadêmica
+    title Do primeiro algoritmo ao full stack
     1ª fase · 2025/1 : Resolução de Problemas Computacionais
                      : Fundamentos Matemáticos
                      : Sistemas Eletrônicos
@@ -97,7 +143,7 @@ timeline
                      : Resolução de Problemas Estruturados I
                      : Gerenciamento de Dados I
                      : Arquitetura de Computadores
-                     : Estatística e Cálculo Integral
+                     : Estatística · Cálculo Integral
     4ª fase · agora 🚧 : Projeto e Otimização de Algoritmos
                        : Desenvolvimento de Aplicações II
                        : Gerenciamento de Dados II
@@ -107,17 +153,32 @@ timeline
 ```
 
 <details>
+<summary><b>🗓️ Minha semana na 4ª fase</b> (clique para abrir)</summary>
+<br/>
+
+| Dia | Disciplina | Tem a ver com |
+|---|---|---|
+| Segunda | Desenvolvimento de Aplicações II | 🏢 Gestão de Espaços |
+| Terça | Resolução de Problemas Estruturados II | 🧠 estruturas de dados |
+| Quarta | Gerenciamento de Dados II | 🐘 PostgreSQL · 🍃 MongoDB |
+| Quinta | Sistemas Operacionais | ⚙️ processos, memória, threads |
+| Sexta | Projeto e Otimização de Algoritmos | 🚀 complexidade e otimização |
+| Sábado | Cálculo Numérico | 📐 métodos numéricos |
+
+</details>
+
+<details>
 <summary><b>📚 O que estudo, por área</b> (clique para abrir)</summary>
 <br/>
 
 | Área | Disciplinas | Na prática |
 |---|---|---|
-| 🌐 **Desenvolvimento web** | Desenvolvimento de Aplicações I e II 🚧 · Design de Interação | Aplicações completas com React no front e Java/Node no back, pensando na experiência do usuário |
+| 🌐 **Desenvolvimento web** | Desenvolvimento de Aplicações I e II 🚧 · Design de Interação | Aplicações completas com React no front e Java/Node no back |
 | 💻 **Programação** | Laboratório de Programação · Programação Orientada a Objetos | Código limpo, POO e padrões de projeto em Java |
-| 🗄️ **Dados** | Gerenciamento de Dados I e II 🚧 · Estatística | Modelagem relacional com PostgreSQL e NoSQL com MongoDB |
-| 🧠 **Algoritmos** | Resolução de Problemas Computacionais · Resolução de Problemas Estruturados I e II 🚧 · Projeto e Otimização de Algoritmos 🚧 · Lógica Computacional | Estruturas de dados, análise de complexidade e otimização |
-| ⚙️ **Sistemas e hardware** | Sistemas Operacionais 🚧 · Arquitetura de Computadores · Sistemas Digitais · Sistemas Eletrônicos | Do transistor ao sistema operacional: como o código vira execução |
-| 📐 **Matemática** | Fundamentos Matemáticos · Funções e Derivadas · Cálculo Integral · Cálculo Numérico 🚧 | A base para analisar e otimizar algoritmos |
+| 🗄️ **Dados** | Gerenciamento de Dados I e II 🚧 · Estatística | Modelagem relacional, SQL e NoSQL |
+| 🧠 **Algoritmos** | Resolução de Problemas Computacionais · Estruturados I e II 🚧 · Projeto e Otimização de Algoritmos 🚧 · Lógica Computacional | Estruturas de dados, complexidade e otimização |
+| ⚙️ **Sistemas** | Sistemas Operacionais 🚧 · Arquitetura de Computadores · Sistemas Digitais · Sistemas Eletrônicos | Do transistor ao sistema operacional |
+| 📐 **Matemática** | Fundamentos Matemáticos · Funções e Derivadas · Cálculo Integral · Cálculo Numérico 🚧 | A base para analisar algoritmos |
 
 <sub>🚧 = cursando agora</sub>
 
@@ -125,60 +186,29 @@ timeline
 
 ---
 
-## 🚀 Projeto principal
+## 📈 Complexidade do meu aprendizado
 
-<h3 align="center">🏢 Gestão de Espaços</h3>
+```text
+  conhecimento
+       ▲
+       │                                         ╭── full stack 🚀
+       │                                   ╭─────╯
+       │                         ╭─────────╯  POO · banco de dados
+       │               ╭─────────╯
+       │       ╭───────╯  lógica · primeiros sites
+       │ ──────╯
+       └──────────────────────────────────────────────────▶ tempo
+         2025/1      2025/2        2026/1        2026/2
 
-<p align="center">
-  Aplicação web para gestão de espaços, desenvolvida na disciplina de <b>Desenvolvimento de Aplicações II</b>.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=flat" alt="em desenvolvimento" />
-  <img src="https://img.shields.io/badge/projeto-acad%C3%AAmico-4FC3F7?style=flat" alt="acadêmico" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/pr223071?tab=repositories&q=GestaoEspa"><img src="https://img.shields.io/badge/ver%20reposit%C3%B3rio-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="ver repositório" /></a>
-</p>
-
-## 🧩 Outros projetos
-
-<p align="center">
-  <a href="https://github.com/pr223071/sistema-bancario-java-poo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=sistema-bancario-java-poo&theme=tokyonight&hide_border=true" alt="sistema-bancario-java-poo" />
-  </a>
-  <a href="https://github.com/pr223071/Jogo-dino-web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=Jogo-dino-web&theme=tokyonight&hide_border=true" alt="Jogo-dino-web" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/pr223071/mercado-preco-bom">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=mercado-preco-bom&theme=tokyonight&hide_border=true" alt="mercado-preco-bom" />
-  </a>
-  <a href="https://github.com/pr223071/Calculadora-Java-com-Interface">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=pr223071&repo=Calculadora-Java-com-Interface&theme=tokyonight&hide_border=true" alt="Calculadora-Java-com-Interface" />
-  </a>
-</p>
-
-<details>
-<summary><b>Mais projetos</b></summary>
-<br/>
-
-| Projeto | Sobre |
-|---|---|
-| [catálogo-coopera-tomates](https://github.com/pr223071?tab=repositories&q=coopera) | Site que mostra modelos de itens para os clientes escolherem |
-| [Site-Profissional-de-Fotografia](https://github.com/pr223071/Site-Profissional-de-Fotografia) | Site de portfólio para fotógrafo |
-
-</details>
+  Complexidade: O(café) ☕  — cresce junto com as linhas de código
+```
 
 ---
 
-## 📊 Estatísticas
+## 📊 GitHub em números
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pr223071&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github" alt="estatísticas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pr223071&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github&include_all_commits=true" alt="estatísticas" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pr223071&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="linguagens" />
 </p>
 
@@ -187,15 +217,34 @@ timeline
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pr223071&theme=tokyo-night&hide_border=true&area=true" alt="gráfico de atividade" />
+  <img src="https://github-profile-trophy.vercel.app/?username=pr223071&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="troféus" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pr223071&theme=tokyo-night&hide_border=true&area=true&custom_title=Minhas%20contribui%C3%A7%C3%B5es" alt="gráfico de atividade" />
+</p>
+
+### 🐍 A cobrinha que come minhas contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pr223071/pr223071/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pr223071/pr223071/output/github-snake.svg" />
+    <img alt="cobrinha das contribuições" src="https://raw.githubusercontent.com/pr223071/pr223071/output/github-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
 
-## 🔗 Vamos conversar?
+## 📫 Fale comigo
 
 <p align="center">
-  <a href="mailto:pr223071@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:pr223071@gmail.com"><img src="https://img.shields.io/badge/pr223071@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/pr223071"><img src="https://img.shields.io/badge/GitHub-pr223071-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <i>"Primeiro faz funcionar. Depois faz certo. Depois faz rápido."</i>
 </p>
 
 <p align="center">
