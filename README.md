@@ -1,12 +1,5 @@
-<!-- ============================== BANNER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Paulo%20Ricardo&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descAlignY=56&descSize=20" alt="banner" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/pr223071">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=4FC3F7&center=true&vCenter=true&width=700&lines=%24+whoami;Paulo+Ricardo+%E2%80%94+dev+web+full+stack+%E2%98%95%E2%9A%9B%EF%B8%8F;Java+no+back-end.+React+no+front-end.;Node.js+%2B+PostgreSQL+%2B+MongoDB;Ordenando+o+ranking+com+Quick+Sort+%F0%9F%A6%96;Otimizando+de+O(n%C2%B2)+para+O(n+log+n)+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
+  <img src="header.svg" alt="Paulo Ricardo — Full Stack Developer" width="100%" />
 </p>
 
 <p align="center">
